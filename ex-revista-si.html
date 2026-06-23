@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca Academia - Catálogo de Revistas/Revista Superinteressante</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-black text-zinc-100 min-h-screen flex flex-col">
+
+    <header class="bg-zinc-800 border-b border-zinc-700 px-6 py-4 flex justify-between items-center shadow-md">
+        <h1 class="text-2xl font-bold tracking-tight text-[#FFEAAA]">
+            Biblioteca <span class="text-[#AA8E39] font-normal">Academia</span> 
+        </h1>
+        <a href="catalogo-revista.html" class="px-4 py-2 bg-zinc-700 hover:bg-zinc-600 text-sm font-medium rounded-lg transition border border-zinc-600">
+            ← Voltar ao Catálogo
+        </a>
+    </header>
+
+    <!-- Seção de modos alternativos -->
+    <section class="bg-black px-6 py-3 flex flex-wrap gap-3">
+        <!-- Botão de mudança entre modo claro/escuro -->
+        <button onclick="toggleTheme()" class="px-3 py-1.5 text-xs font-medium rounded-md bg-zinc-800 border border-zinc-600 hover:bg-zinc-700 transition cursor-pointer">
+            🌓 Alternar Tema
+        </button>
+        <!-- Botão de mudança para modo de daltonismo-->
+        <button onclick="toggleColorblindMode()" class="px-3 py-1.5 text-xs font-medium rounded-md bg-zinc-800 border border-zinc-600 hover:bg-zinc-700 transition cursor-pointer">
+            🎨 Modo Daltonismo
+        </button>
+        <!-- Botão para leitor de tela -->
+        <button onclick="toggleTextToSpeech()" class="px-3 py-1.5 text-xs font-medium rounded-md bg-zinc-800 border border-zinc-600 hover:bg-zinc-700 transition cursor-pointer">
+            🔊 Ler Tela
+        </button>
+    </section>
+    <!-- Seção de propaganda altenarnando -->
+    <section class="bg-[#806515] text-[#FFEAAA] py-3 text-center text-sm font-medium shadow-inner">
+        <div id="adText">Promoção do mês: Ganhe 1 mês grátis ao indicar um amigo!</div>
+    </section>
+
+<main class="flex-grow max-w-5xl mx-auto p-8">
+<div class="bg-zinc-800 border border-zinc-700 rounded-2xl p-8">
+<div class="grid md:grid-cols-2 gap-8">
+
+<div class="relative">
+    <div class="overflow-hidden rounded-xl border border-zinc-700">
+        <img
+             src="superinteressante-1.jpg"
+             alt="Capa Superinteressante"
+             class="w-full h-96 object-cover">
+    </div>
+</div>
+
+<div>
+<h2 class="text-3xl font-bold mb-4">Superinteressante - Futuro da IA</h2>
+<p><strong>Autor:</strong> Editora Abril</p>
+<p><strong>Publicação original:</strong> 2026</p>
+<h3 class="text-xl font-bold mt-6 mb-2">Sinopse</h3>
+<p>Edição especial explorando tendências e impactos da inteligência artificial.</p>
+</div>
+</div>
+</div>
+</main>
+
+    <footer class="bg-zinc-800 border-t border-zinc-700 py-4 text-center text-xs font-semibold text-zinc-500">
+        &copy; 2026 Biblioteca Academia - Todos os direitos reservados.
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,156 @@
+@import "tailwindcss";
+
+/* Ajuste de variáveis de tema */
+:root {
+    --bg-zinc-850: #202025;
+}
+
+/* Fonte */
+body {
+    font-family: 'Times New Roman', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Variação da cor base */
+.bg-zinc-850 {
+    background-color: var(--bg-zinc-850);
+}
+
+/* Efeito de zoom */
+.zoomable {
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.zoomable:hover {
+    transform: translateY(-4px);
+}
+
+/* ==========
+   Modo Claro 
+   ========== */
+
+/* bg-zinc-900 vira o fundo geral FFEECA */
+body.light-mode section.bg-black,
+body.light-mode {
+    background-color: #FFEECA !important;
+    color: #18181b !important;
+}
+
+/* bg-zinc-800 e bg-zinc-850 (Header, Nav, Containers) ganham uma variação sutil */ 
+body.light-mode header,
+body.light-mode nav,
+body.light-mode .card-box,
+body.light-mode #agenda > div.bg-zinc-800,
+body.light-mode #eventos div.bg-zinc-800,
+body.light-mode #comunicacao div.bg-zinc-800,
+body.light-mode #sobre div,
+body.light-mode #userPanel {
+    background-color: #EDD4AF !important;
+    border-color: #C2A649 !important;
+}
+
+/* Elementos de Texto */
+body.light-mode h1,
+body.light-mode h2,
+body.light-mode h3,
+body.light-mode h4,
+body.light-mode p,
+body.light-mode span,
+body.light-mode strong,
+body.light-mode li {
+    color: #18181b !important;
+}
+
+body.light-mode .text-zinc-400,
+body.light-mode .text-zinc-500,
+body.light-mode label {
+    color: #44444a !important; 
+}
+
+/* --- Botões de Alternar Tema, Daltonismo e Ler Tela --- */
+body.light-mode section.bg-black button {
+    background-color: #EDD4AF !important; /* Cor solicitada nos botões */
+    border-color: #C2A649 !important;      
+    color: #18181b !important;             
+}
+body.light-mode section.bg-black button:hover {
+    background-color: #C2A649 !important;  
+}
+
+/* --- Inputs, Selects e Textareas (Mapeados do bg-zinc-900 original) --- */
+body.light-mode select,
+body.light-mode input,
+body.light-mode textarea,
+body.light-mode #eventos .bg-black {
+    background-color: #FFEECA !important; /* Retorna à cor básica para simular o fundo do input original */
+    border-color: #C2A649 !important;
+    color: #18181b !important;
+}
+body.light-mode select:focus,
+body.light-mode input:focus,
+body.light-mode textarea:focus {
+    border-color: #AA8E39 !important;
+}
+
+/* --- Botão de Usuário --- */
+body.light-mode .user-btn {
+    background-color: transparent !important;
+    border-color: transparent !important;
+    color: #18181b !important;
+}
+body.light-mode .user-btn:hover {
+    background-color: #C2A649 !important; 
+}
+
+/* --- Mudanças complementares para as páginas de catálogo --- */
+/* ==========================
+   CATÁLOGO - MODO CLARO
+   ========================== */
+
+/* Caixas dos livros */
+body.light-mode main .grid > div {
+    background-color: #EDD4AF !important;
+    border-color: #C2A649 !important;
+}
+
+/* Títulos dos livros */
+body.light-mode main .grid > div h3 {
+    color: #18181b !important;
+}
+
+/* Textos secundários */
+body.light-mode main .grid > div p {
+    color: #44444a !important;
+}
+
+/* Tags de categoria */
+body.light-mode main .grid > div span {
+    background-color: #AA8E39 !important;
+    color: #FFEECA !important;
+}
+
+/* Botões "Acessar Conteúdo" */
+body.light-mode main .grid > div button {
+    background-color: #AA8E39 !important;
+    color: #FFEECA !important;
+    border: 1px solid #806515 !important;
+}
+
+body.light-mode main .grid > div button:hover {
+    background-color: #806515 !important;
+}
+
+/* Botão "Voltar ao Acervo" */
+body.light-mode footer,
+body.light-mode header a {
+    background-color: #EDD4AF !important;
+    border-color: #C2A649 !important;
+    color: #18181b !important;
+}
+
+body.light-mode header a:hover {
+    background-color: #C2A649 !important;
+}
+
+body.light-mode main > div.bg-zinc-800 {
+    background-color: #EDD4AF !important;
+    border-color: #C2A649 !important;
+}
